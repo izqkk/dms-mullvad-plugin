@@ -1,0 +1,15 @@
+{
+    "id": "mullvadVpn",
+    "name": "Mullvad VPN",
+    "description": "Control, configure and monitor Mullvad VPN from DankBar and Control Center",
+    "version": "1.0.0",
+    "author": "izqkk",
+    "type": "widget",
+    "capabilities": ["vpn", "network", "dankbar-widget", "control-center"],
+    "component": "./MullvadWidget.qml",
+    "settings": "./MullvadSettings.qml",
+    "icon": "vpn_lock",
+    "requires_dms": ">=0.1.0",
+    "requires": ["mullvad"],
+    "permissions": ["settings_read", "settings_write", "process"]
+}

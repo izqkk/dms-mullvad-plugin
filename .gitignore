@@ -1,0 +1,10 @@
+# Editor / OS
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
+
+# QML cache
+*.qmlc
+*.jsc
