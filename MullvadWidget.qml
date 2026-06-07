@@ -280,7 +280,7 @@ PluginComponent {
             DankIcon {
                 name: root.statusIcon()
                 color: root.statusColor()
-                font.pixelSize: root.iconSize
+                size: root.iconSize
                 anchors.verticalCenter: parent.verticalCenter
 
                 RotationAnimator on rotation {
@@ -309,7 +309,7 @@ PluginComponent {
             DankIcon {
                 name: root.statusIcon()
                 color: root.statusColor()
-                font.pixelSize: Theme.iconSize - 6
+                size: Theme.iconSize - 6
                 anchors.horizontalCenter: parent.horizontalCenter
 
                 RotationAnimator on rotation {
@@ -375,7 +375,7 @@ PluginComponent {
                             DankIcon {
                                 name: root.statusIcon()
                                 color: root.statusColor()
-                                font.pixelSize: Theme.iconSize
+                                size: Theme.iconSize
                                 anchors.verticalCenter: parent.verticalCenter
                             }
                             StyledText {
@@ -464,7 +464,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             name: "refresh"
                             color: Theme.primary
-                            font.pixelSize: Theme.iconSize - 2
+                            size: Theme.iconSize - 2
                         }
                         MouseArea {
                             id: reconnectArea
@@ -505,7 +505,7 @@ PluginComponent {
                                 DankIcon {
                                     name: modelData.icon
                                     color: modelData.active ? Theme.primary : Theme.surfaceVariantText
-                                    font.pixelSize: Theme.iconSize - 2
+                                    size: Theme.iconSize - 2
                                     anchors.horizontalCenter: parent.horizontalCenter
                                 }
                                 StyledText {
@@ -605,7 +605,7 @@ PluginComponent {
                                 DankIcon {
                                     name: modelData.isCountry ? "public" : "location_city"
                                     color: current ? Theme.primary : Theme.surfaceVariantText
-                                    font.pixelSize: Theme.iconSizeSmall
+                                    size: Theme.iconSizeSmall
                                     anchors.verticalCenter: parent.verticalCenter
                                 }
                                 StyledText {
